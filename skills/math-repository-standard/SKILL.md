@@ -26,3 +26,7 @@ description: Apply the OurGoldbachProofs publication standard when creating, ext
 - 对已核验的关键提交记录作者账号、任务链接、提交 SHA、证明内容、合入 PR 及 CI 证据。有可靠记录时，公开推送、合入和完成 CI 分别标注精确时间，至少到分钟，并写明时区。Git 作者时间与服务器公开事件各自注明来源。优先权比较采用可核验的公开记录。
 - **新生成的成果论文作者栏统一写 `OurGoldbachProofs`。** LaTeX 使用 `\author{OurGoldbachProofs}`。论文元数据、推荐引用及论文归档记录使用相同作者署名。可公开的个人贡献在论文致谢、README 或贡献者表中按任务和提交列明。尊重已有论文的署名和第三方材料的权利。
 - 已公开的论文、代码分别链接到实际版本和 DOI。区分软件版本 DOI、论文 DOI、概念 DOI 与尚未发布的预留 DOI。核对归档对应的 tag、提交、文件与许可证。提交前检查 README 的命令、证据链接和论文元数据。
+
+## 案例仓库
+
+整理 Lean 成果时，可参考 `Goldbach-Proofs/binary-goldbach-chowla` 的双语首页、数学结果对照、提交者与时间表、顶层定理入口、公理审计和软件归档。[案例仓库](https://github.com/Goldbach-Proofs/binary-goldbach-chowla) · [定理入口](https://github.com/Goldbach-Proofs/binary-goldbach-chowla/blob/main/Results.lean) · [公理审计](https://github.com/Goldbach-Proofs/binary-goldbach-chowla/blob/main/Audit.lean)

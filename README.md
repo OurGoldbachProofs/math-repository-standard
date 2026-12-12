@@ -15,4 +15,9 @@
 
 - [Skill 规范](skills/math-repository-standard/SKILL.md)
 - [成果 README 模板](skills/math-repository-standard/assets/README.template.md)
-- [整理示例与证据记录](https://github.com/Goldbach-Proofs/binary-goldbach-chowla)
+
+## 案例仓库
+
+**`Goldbach-Proofs/binary-goldbach-chowla`** 展示了如何发布一项 Lean 形式化成果。首页说明二元 Corrádi–Kátai 猜想的原陈述、全整数结论和偶数目标上的定量改进，并列明随附的 Dirichlet GRH 依赖。贡献记录把提交者、时间和 CI 链接对应到具体定理。[案例仓库及 README](https://github.com/Goldbach-Proofs/binary-goldbach-chowla)
+
+复现时可从 `Results.lean` 找到顶层定理，从 `Audit.lean` 查看命题与公理审计，再通过版本 DOI 定位已公开的源码包。[定理入口](https://github.com/Goldbach-Proofs/binary-goldbach-chowla/blob/main/Results.lean) · [审计入口](https://github.com/Goldbach-Proofs/binary-goldbach-chowla/blob/main/Audit.lean) · [Zenodo 软件归档](https://doi.org/10.5281/zenodo.24971842)
