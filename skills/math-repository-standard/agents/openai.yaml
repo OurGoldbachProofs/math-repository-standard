@@ -1,0 +1,4 @@
+interface:
+  display_name: "数学成果仓库规范"
+  short_description: "统一数学成果仓库的标题、README、Topics、署名和核验记录"
+  default_prompt: "按 OurGoldbachProofs 规范整理这个数学成果仓库。"
