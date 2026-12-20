@@ -1,4 +1,4 @@
 interface:
   display_name: "数学成果仓库规范"
-  short_description: "统一数学成果仓库的标题、README、Topics、署名和核验记录"
-  default_prompt: "按 OurGoldbachProofs 规范整理这个数学成果仓库。"
+  short_description: "查证原创成果，整理专题合集、数学论文、GitHub 首页与独立核验记录"
+  default_prompt: "使用 $math-repository-standard 检索公开先例并按 OurGoldbachProofs 规范归档成果。About 写清解决的猜想，README 聚焦数学，编译报告放进 VERIFICATION.md。"
